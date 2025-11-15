@@ -1,6 +1,7 @@
-function NameCall(name:string){
-    console.log("hello",name)
+function NameCall(name: string) {
+  console.log("hello", name);
 }
 
+NameCall("heelo");
 
-NameCall("onkar")
+const name = "ram";
