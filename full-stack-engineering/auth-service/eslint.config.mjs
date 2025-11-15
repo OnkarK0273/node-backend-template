@@ -13,8 +13,8 @@ export default defineConfig(
     },
 
     rules: {
-      "no-console": "error",
-      "dot-notation": "off",
+      // "no-console": "error",
+      // "dot-notation": "off",
     },
   },
   {

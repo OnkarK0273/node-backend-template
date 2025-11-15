@@ -1,9 +1,5 @@
-function NameCall(name: string) {
-  console.log("hello", name);
-  console.log("weloconde", name);
-}
+import { Config } from "./config/index.js";
 
-NameCall("heelo");
+const port = Config.PORT
 
-    const name = 'rrr'
-NameCall("heelo");
+console.log("port", port)
