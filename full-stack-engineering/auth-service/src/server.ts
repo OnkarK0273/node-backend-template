@@ -4,3 +4,6 @@ function NameCall(name: string) {
 }
 
 NameCall("heelo");
+
+    const name = 'rrr'
+NameCall("heelo");
