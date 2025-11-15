@@ -1,5 +1,14 @@
-import { Config } from "./config/index.js";
+import app from "./app.ts";
+import { Config } from "./config/index.ts";
 
-const port = Config.PORT
+const startServer = () => {
+  const PORT = Config.PORT;
+  try {
+    app.listen(PORT, () => console.log(`PORT ${PORT} running...`));
+  } catch (error) {
+    console.error(error);
+    process.exit(1);
+  }
+};
 
-console.log("port", port)
+startServer();
