@@ -5,3 +5,5 @@ function NameCall(name: string) {
 NameCall("heelo");
 
 const name = "ram";
+
+console.log(name);
